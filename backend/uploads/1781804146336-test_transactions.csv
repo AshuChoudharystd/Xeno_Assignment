@@ -1,0 +1,16 @@
+transactionId,customerName,phone,transactionDate,amount,country
+TXN001,Ashu Choudhary,9876543210,2025-04-16,1500,India
+TXN002,Rahul Sharma,87654321,2025-04-15,750,Singapore
+TXN003,Priya Singh,9876543211,2025-04-10,2100,India
+TXN004,John Tan,81234567,2025-04-12,980,Singapore
+TXN005,Rohan Gupta,,2025-04-11,450,India
+TXN006,Ananya Das,98765432,2025-04-18,300,India
+TXN007,Kevin Lim,812345678,2025-04-18,600,Singapore
+TXN008,Meera Joshi,9876543212,2025-02-31,1250,India
+TXN009,Sarah Lee,87654322,,800,Singapore
+TXN010,Vikram Patel,9876543213,2025-04-09,1750,India
+TXN011,Ashu Choudhary,9876543210,2025-04-16,1500,India
+TXN012,Rahul Sharma,87654321,2025-04-15,750,Singapore
+TXN013,Karan Mehta,9876543214,2025-04-14,5000,India
+TXN014,Emily Wong,82345678,2025-04-13,3200,Singapore
+TXN015,Nisha Verma,,2025-02-30,900,India
